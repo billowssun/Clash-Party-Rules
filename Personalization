@@ -1,4 +1,17 @@
 +rules:
+  
+  # Google补充
+  - DOMAIN-SUFFIX,gvt1.com,节点选择
+  - DOMAIN-SUFFIX,gvt1-cn.com,节点选择
+  - DOMAIN-SUFFIX,gvt2.com,节点选择
+  - DOMAIN,update.googleapis.com,节点选择
+  - DOMAIN,clients2.google.com,节点选择
+  - DOMAIN,clients4.google.com,节点选择
+  - DOMAIN,clients2.googleusercontent.com,节点选择
+  - DOMAIN,chrome-sync.google.com,节点选择
+  - DOMAIN,chromewebstore.google.com,节点选择
+  
+  
   # Claude / Anthropic 核心域名
   - DOMAIN-SUFFIX,anthropic.com,节点选择
   - DOMAIN-SUFFIX,claude.ai,节点选择
